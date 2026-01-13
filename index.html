@@ -8,11 +8,17 @@
 <body>
     <h1 id="count"></h1>
     <script>
-        document.addEventListener('keypress', (event) => {
+        //1 will be added to the count and displayed on the screen.
+        //keyup, means I have to press the key every time for the function to run. keydown means I just hold the key down and the function will run.
+    let count = 0
+    document.addEventListener('keyup', (event) => {
         if (event.key === ' ' || event.code === 'Space') {
             //Add 1 to the count
             count += 1
             document.getElementBydId('count').innerHTML = count
+        }
+        else if (event.key === 'f' || event.code === 'KeyF') {
+            document.getElementById('count').innerHTML = "NO BAD WORDS"
         }
         });
     </script>
